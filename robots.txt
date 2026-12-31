@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://keblezhu-eng.github.io/awesome-free-browser-games/sitemap.xml
