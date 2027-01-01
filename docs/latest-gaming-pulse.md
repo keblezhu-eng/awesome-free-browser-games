@@ -1,7 +1,8 @@
 # PlayNova Gaming Pulse — Latest Interactive Guides & Rankings
 
-Auto-synced daily from [miwanapp.com/feed.json](https://miwanapp.com/feed.json) (Updated: 2026-12-31):
+Auto-synced daily from [miwanapp.com/feed.json](https://miwanapp.com/feed.json) (Updated: 2027-01-01):
 
+- [The 2027 Casual Browser Gaming Boom: Why Players Are Skipping App Stores for Instant Web Play](https://miwanapp.com/articles/why-browser-games-are-beating-app-stores-in-2027-casual-shift?utm_source=github&utm_medium=pulse_sync) — Indie distribution is surging back to the browser and players everywhere are trading sweaty ranked queues for fast, joyous casual play. Here is why 2027 belongs to instant HTML5 & WebGL web games.
 - [Best Free Browser Puzzle Games Without Downloads in 2026 (Instant Play)](https://miwanapp.com/articles/best-free-browser-puzzle-games-no-download-2026?utm_source=github&utm_medium=pulse_sync) — Looking for genuinely deep puzzle games you can open in Safari or Chrome in two seconds with zero 400 MB app installs? We tested every PlayNova board across 466 handcrafted levels to pick the absolute best.
 - [Why One-Handed Browser Puzzles Are Replacing 400 MB Gaming Apps in 2026](https://miwanapp.com/articles/why-one-handed-browser-puzzles-beat-400mb-mobile-apps-2026?utm_source=github&utm_medium=pulse_sync) — Storage warnings, mandatory logins, and bloated updates have quietly pushed millions of casual players back to Safari and Chrome. Here is why one-handed instant web puzzles feel so much better right now.
 - [All 20 PlayNova Browser Games Ranked: From Zero-Stress Cozy to Brutal 10×10 Logic](https://miwanapp.com/articles/20-free-browser-games-ranked-by-difficulty-and-chill-factor?utm_source=github&utm_medium=pulse_sync) — Want pure zero-timer relaxation or a brutal 10×10 logic grid that makes your brain sweat? We scored all 20 PlayNova browser games on chill factor, difficulty, and speed so you can pick instantly.
