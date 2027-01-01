@@ -1,0 +1,168 @@
+{
+  "updatedAt": "2027-01-01T03:27:15.939Z",
+  "totalGames": 20,
+  "totalLevels": 509,
+  "source": "https://miwanapp.com",
+  "games": [
+    {
+      "slug": "slipstream-isle",
+      "title": "Slipstream Isle",
+      "subtitle": "Downhill Racing",
+      "category": "Racing",
+      "pitch": "Carve downhill across six island roads.",
+      "levels": 6
+    },
+    {
+      "slug": "cloudwing",
+      "title": "Cloudwing",
+      "subtitle": "Sky Flight",
+      "category": "Arcade",
+      "pitch": "Pilot your plane between floating islands.",
+      "levels": 1
+    },
+    {
+      "slug": "cloud-putt",
+      "title": "Cloud Putt",
+      "subtitle": "Mini Golf",
+      "category": "Arcade",
+      "pitch": "Aim for the cup across thirty-six sky-high holes.",
+      "levels": 36
+    },
+    {
+      "slug": "golden-skyline",
+      "title": "Golden Skyline",
+      "subtitle": "Rooftop Parkour",
+      "category": "Arcade",
+      "pitch": "Run, leap and dive across seven spectacular courses.",
+      "levels": 7
+    },
+    {
+      "slug": "sky-orbit",
+      "title": "Sky Orbit",
+      "subtitle": "Marble Race",
+      "category": "Arcade",
+      "pitch": "Race your marble through six cups and branching tracks.",
+      "levels": 36
+    },
+    {
+      "slug": "bridge-brigade",
+      "title": "Bridge Brigade",
+      "subtitle": "Squad Action",
+      "category": "Action",
+      "pitch": "Grow your squad and break through the advancing horde.",
+      "levels": 46
+    },
+    {
+      "slug": "cloud-dash",
+      "title": "Cloud Dash",
+      "subtitle": "Lane Runner",
+      "category": "Runner",
+      "pitch": "Jump, slide and follow the coin trail.",
+      "levels": 5
+    },
+    {
+      "slug": "bay-bus",
+      "title": "Bay Bus",
+      "subtitle": "Airport Parking",
+      "category": "Traffic Puzzle",
+      "pitch": "Clear the lot and get every rider aboard.",
+      "levels": 15
+    },
+    {
+      "slug": "bamboo-burst",
+      "title": "Bamboo Burst",
+      "subtitle": "Bubble Match",
+      "category": "Bubble Puzzle",
+      "pitch": "Aim, bounce and pop your way through ten colorful puzzles.",
+      "levels": 10
+    },
+    {
+      "slug": "frost-squad",
+      "title": "Frost Squad",
+      "subtitle": "Winter Gate Runner",
+      "category": "Arcade",
+      "pitch": "Lead your squad over icy gaps and take on seven bosses.",
+      "levels": 7
+    },
+    {
+      "slug": "polar-sled",
+      "title": "Polar Sled",
+      "subtitle": "Slingshot Sledding",
+      "category": "Arcade",
+      "pitch": "Launch, steer and upgrade your ride across five landscapes.",
+      "levels": 5
+    },
+    {
+      "slug": "stackflare",
+      "title": "Stackflare",
+      "subtitle": "Adventure",
+      "category": "Block Puzzle",
+      "pitch": "Fit blocks into gaps. Clear two lines at once for a combo!",
+      "levels": 20
+    },
+    {
+      "slug": "packjoy",
+      "title": "Packjoy",
+      "subtitle": "A Place for Everything",
+      "category": "Sorting Puzzle",
+      "pitch": "Tap the right items to fill each bin and tidy a messy room.",
+      "levels": 10
+    },
+    {
+      "slug": "ziporbit",
+      "title": "ZipOrbit",
+      "subtitle": "Clear the Orbit",
+      "category": "Strategy Puzzle",
+      "pitch": "Launch piggies around the track to pop matching pixels.",
+      "levels": 21
+    },
+    {
+      "slug": "beadbloom",
+      "title": "BeadBloom",
+      "subtitle": "Sparkle & Sort",
+      "category": "Gem Puzzle",
+      "pitch": "Swap sparkling beads to reveal a hidden picture.",
+      "levels": 200
+    },
+    {
+      "slug": "cluetrail",
+      "title": "Clue Trail",
+      "subtitle": "Follow the Paws",
+      "category": "Logic Puzzle",
+      "pitch": "Use color clues to find the cats. No two can touch!",
+      "levels": 15
+    },
+    {
+      "slug": "gecko-splash",
+      "title": "Gecko Splash",
+      "subtitle": "Water Puzzle",
+      "category": "Puzzle",
+      "pitch": "Dig channels through the dirt and guide clean water to Minty the gecko’s shower.",
+      "levels": 30
+    },
+    {
+      "slug": "timber-twist",
+      "title": "Timber Twist",
+      "subtitle": "Screw Puzzle",
+      "category": "Puzzle",
+      "pitch": "Unscrew wooden planks, find an open socket and let every piece fall.",
+      "levels": 30
+    },
+    {
+      "slug": "rug-day",
+      "title": "Rug Day",
+      "subtitle": "Cleaning Puzzle",
+      "category": "Puzzle",
+      "pitch": "Hose, scrub and wipe eight detailed rugs to reveal their hidden patterns.",
+      "levels": 8
+    },
+    {
+      "slug": "frostslide",
+      "title": "Frostslide",
+      "subtitle": "Avalanche Escape",
+      "category": "Arcade",
+      "pitch": "Steer through the snow and stay ahead of the avalanche.",
+      "levels": 1
+    }
+  ]
+}
