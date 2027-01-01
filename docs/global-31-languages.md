@@ -1,4 +1,4 @@
-# Miwanapp Game — 31 Global Language Editions & RSS Feeds (2027-01-01)
+# Miwanapp Game — 31 Global Language Editions & RSS Feeds (2027-01-02)
 
 Every edition below provides native-language browser game hubs, 20 localized game guides, 15 thematic collections, interactive gaming tools, and a real-time WebSub RSS feed.
 
