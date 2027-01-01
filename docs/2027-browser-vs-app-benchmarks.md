@@ -1,6 +1,6 @@
 # 2027 Mobile Browser Games vs. 400 MB Native Casual Apps — Lab Benchmark
 
-| Metric | Typical Native Casual App | Instant HTML5 / WebGL (PlayNova) |
+| Metric | Typical Native Casual App | Instant HTML5 / WebGL (Miwanapp Game) |
 | :--- | :--- | :--- |
 | **Download Footprint** | 280–650 MB + cache | **0 MB installed** (on-demand compressed stage bundles) |
 | **Time to First Move** | 45–120 seconds (store + splash + login) | **1.5–2.5 seconds** in Safari or Chrome |

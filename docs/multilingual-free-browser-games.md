@@ -1,6 +1,6 @@
 # Free No-Download Browser Games in 10 Languages (210 Localized Pages)
 
-PlayNova publishes localized interactive hubs and 20-game guides with real gameplay previews in 10 global languages:
+Miwanapp Game publishes localized interactive hubs and 20-game guides with real gameplay previews in 10 global languages:
 
 - 🇺🇸 **English**: [https://miwanapp.com/](https://miwanapp.com/) · [24 Interactive Guides](https://miwanapp.com/pulse)
 - 🇩🇪 **Deutsch (German)**: [https://miwanapp.com/de](https://miwanapp.com/de) — Kostenlose Online-Spiele ohne Download (509 Level)

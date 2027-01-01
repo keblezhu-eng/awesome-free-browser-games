@@ -8,9 +8,9 @@
 A **daily-updated open directory, lab benchmark dataset, and free embeddable catalog** of instant-play HTML5 & 3D WebGL browser games that run smoothly in **iPhone Safari, Android Chrome, Chromebooks, macOS, and Windows** with **zero app installs, zero login walls, and automatic local browser save progress**.
 
 - 🌐 **Live Interactive Showcase (Play in 1 Click)**: [https://keblezhu-eng.github.io/awesome-free-browser-games/](https://keblezhu-eng.github.io/awesome-free-browser-games/)
-- 🚀 **Full Portal (509 Free Levels)**: [PlayNova (miwanapp.com)](https://miwanapp.com/?utm_source=github&utm_medium=awesome_readme)
+- 🚀 **Full Portal (509 Free Levels)**: [Miwanapp Game (miwanapp.com)](https://miwanapp.com/?utm_source=github&utm_medium=awesome_readme)
 - 🧩 **Daily 3-Level Brain Challenge**: [miwanapp.com/daily](https://miwanapp.com/daily?utm_source=github&utm_medium=awesome_readme)
-- 📖 **24 Interactive Guides & Strategy Playbooks**: [PlayNova Gaming Pulse](https://miwanapp.com/pulse?utm_source=github&utm_medium=awesome_readme)
+- 📖 **24 Interactive Guides & Strategy Playbooks**: [Miwanapp Game Gaming Pulse](https://miwanapp.com/pulse?utm_source=github&utm_medium=awesome_readme)
 - 🛠️ **Free Website Embed Widget & oEmbed API**: [miwanapp.com/embed](https://miwanapp.com/embed?utm_source=github&utm_medium=awesome_readme)
 - 📡 **Open Feeds & AI Directory**: [RSS](https://miwanapp.com/rss.xml) · [JSON Feed 1.1](https://miwanapp.com/feed.json) · [llms.txt](https://miwanapp.com/llms.txt) · [llms-full.txt](https://miwanapp.com/llms-full.txt)
 
@@ -72,7 +72,7 @@ Every game supports a clean, ad-free iframe stage (`?layout=classic`) plus stand
 
 ```html
 <iframe src="https://miwanapp.com/game/timber-twist?level=1&layout=classic" width="100%" height="560" style="border:0;border-radius:16px;max-width:800px" loading="lazy" allowfullscreen></iframe>
-<p><a href="https://miwanapp.com/game/timber-twist">Play Timber Twist &amp; 509 free browser levels on PlayNova →</a></p>
+<p><a href="https://miwanapp.com/game/timber-twist">Play Timber Twist &amp; 509 free browser levels on Miwanapp Game →</a></p>
 ```
 
 Use the live code generator for all 20 games at **[miwanapp.com/embed](https://miwanapp.com/embed)**.
@@ -81,4 +81,4 @@ Use the live code generator for all 20 games at **[miwanapp.com/embed](https://m
 
 ## License & Updates
 
-Metadata, benchmarks, and documentation in this directory are published openly (MIT) and auto-refreshed daily via GitHub Actions from [PlayNova's JSON Feed](https://miwanapp.com/feed.json). Last updated: **2026-12-31**.
+Metadata, benchmarks, and documentation in this directory are published openly (MIT) and auto-refreshed daily via GitHub Actions from [Miwanapp Game's JSON Feed](https://miwanapp.com/feed.json). Last updated: **2026-12-31**.

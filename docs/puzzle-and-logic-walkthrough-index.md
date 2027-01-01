@@ -1,6 +1,6 @@
 # Complete 509-Level Direct Walkthrough & Strategy Index
 
-Jump straight into any stage or read our PlayNova Game Lab strategy playbooks:
+Jump straight into any stage or read our Miwanapp Game Lab strategy playbooks:
 
 - **BeadBloom** (Gem Puzzle · 200 levels) — [Play Lv.1](https://miwanapp.com/game/beadbloom?level=1) · [All Levels & Tips](https://miwanapp.com/guides/beadbloom) · Best for: 200 relaxing sparkling pixel-art puzzles
 - **Bridge Brigade** (Action · 46 levels) — [Play Lv.1](https://miwanapp.com/game/bridge-brigade?level=1) · [All Levels & Tips](https://miwanapp.com/guides/bridge-brigade) · Best for: 46-mission multiplier-gate squad combat
