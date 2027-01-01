@@ -63,31 +63,31 @@ A live, auto-updated open directory and JSON dataset of **free no-download HTML5
 
 ## Latest Global Gaming Pulse Reports (2027-01-01)
 
-- **[Apps voor kinderen: zo kies je geschikte (en leuke) apps — Speel direct gratis in de browser | Miwanapp Game (Nederlands)](https://miwanapp.com/articles/nl-apps-voor-kinderen-zo-kies-je-geschikte-en-leuke-apps-89c8)** *(NL · 2027-01-01)*
-- **[Legendarna postać powróci do Gry o tron. Już 23 września 2026 — Zagraj za darmo bez pobierania | Miwanapp Game (Polski)](https://miwanapp.com/articles/pl-legendarna-postac-powroci-do-gry-o-tron-juz-23-wrzesnia--ffe6)** *(PL · 2027-01-01)*
-- **[12 Days of Checkmate: A Daily Chess Puzzle Series — Instant Free Browser Games & 2027 Play Guide](https://miwanapp.com/articles/12-days-of-checkmate-a-daily-chess-puzzle-series-319e)** *(EN · 2027-01-01)*
-- **[網頁遊戲《章魚一閃》你的料理對象竟然還會空手接白刃！？ — 免下載立即免費開玩 | Miwanapp Game (繁體中文)](https://miwanapp.com/articles/zh-tw-gaming-pulse-f82c64a)** *(ZH-TW · 2027-01-01)*
-- **[깨진 혈맹, 새로운 동맹…모바일 게임 제패한 김택진[韓 IT열전]⑦ — 설치 없이 바로 무료 플레이 | Miwanapp Game (한국어)](https://miwanapp.com/articles/ko-gaming-pulse-it-7-8e73d05)** *(KO · 2027-01-01)*
-- **[I migliori giochi Android gratis (settembre 2026) — Gioca gratis senza scaricare | Miwanapp Game (Italiano)](https://miwanapp.com/articles/it-i-migliori-giochi-android-gratis-settembre-2026-44d0)** *(IT · 2027-01-01)*
-- **[Valse viruswaarschuwingen overspoelen mobiele games — Speel direct gratis in de browser | Miwanapp Game (Nederlands)](https://miwanapp.com/articles/nl-valse-viruswaarschuwingen-overspoelen-mobiele-games-221b)** *(NL · 2027-01-01)*
-- **[Wie ein Speye­rer ohne Vor­kennt­nis­se ein Han­dy­spiel ent­wi­ckel­te — Jetzt kostenlos im Browser spielen | Miwanapp Game (De](https://miwanapp.com/articles/de-wie-ein-speye-rer-ohne-vor-kennt-nis-se-ein-han-dy-spiel-2001)** *(DE · 2027-01-01)*
-- **[Calendrier de l’Avent Epic Games : découvrez le dernier jeu offert du jeudi 31 décembre — Jouer gratuitement sans téléchargement](https://miwanapp.com/articles/fr-calendrier-de-l-avent-epic-games-decouvrez-le-dernier-je-330c)** *(FR · 2027-01-01)*
-- **[Los 26 mejores juegos gratis sin conexión para tu móvil Android e iPhone — Jugar gratis sin descargar | Miwanapp Game (Español)](https://miwanapp.com/articles/es-los-26-mejores-juegos-gratis-sin-conexion-para-tu-movil--ba9c)** *(ES · 2027-01-01)*
-- **[Goeland: Seagull Adventure、あなたをカモメに変身させるインディーゲーム — ダウンロード不要で今すぐプレイ | Miwanapp Game (日本語)](https://miwanapp.com/articles/ja-goeland-seagull-adventure-3e71)** *(JA · 2027-01-01)*
-- **[Epic Games libera novo jogo grátis no celular! Resgate agora no Android (20) — Jogar grátis agora no navegador | Miwanapp Game (](https://miwanapp.com/articles/pt-epic-games-libera-novo-jogo-gratis-no-celular-resgate-ag-e47d)** *(PT · 2027-01-01)*
-- **[Steam 免費遊戲：16 款 2026 年 11 月獨立遊戲推薦，下載即永久保留 — 免下載立即免費開玩 | Miwanapp Game (繁體中文)](https://miwanapp.com/articles/zh-tw-steam-16-2026-11-9645)** *(ZH-TW · 2027-01-01)*
-- **[韓 1인 개발자가 AI로 만든 인디 게임, 6주 만에 44만장 판매 — 설치 없이 바로 무료 플레이 | Miwanapp Game (한국어)](https://miwanapp.com/articles/ko-gaming-pulse-1-ai-6-44-e937837)** *(KO · 2027-01-01)*
-- **[Still Stars: gioco 3D gratis nel browser, in italiano — Gioca gratis senza scaricare | Miwanapp Game (Italiano)](https://miwanapp.com/articles/it-still-stars-gioco-3d-gratis-nel-browser-in-italiano-6bbb)** *(IT · 2027-01-01)*
-- **[Zangeki Tofu (斬撃豆腐) is a browser game where you play a hunk ... — Instant Free Browser Games & 2027 Play Guide](https://miwanapp.com/articles/zangeki-tofu-is-a-browser-game-where-you-play-a-hunk-d7b5)** *(EN · 2027-01-01)*
-- **[10 cele mai bune generatoare de jocuri cu IA (decembrie 2026) — Joacă gratuit fără descărcare | Miwanapp Game (Română)](https://miwanapp.com/articles/ro-10-cele-mai-bune-generatoare-de-jocuri-cu-ia-decembrie-2-4d00)** *(RO · 2027-01-01)*
-- **[Tech: Itt a lehetőség elkapni a tettest: zseni kis fantomképrajzolós játék terjed — Játssz ingyen letöltés nélkül | Miwanapp Gam](https://miwanapp.com/articles/hu-tech-itt-a-lehetoseg-elkapni-a-tettest-zseni-kis-fantomk-813a)** *(HU · 2027-01-01)*
-- **[13 νέα δωρεάν παιχνίδια κυκλοφόρησαν στο Steam — Παίξε δωρεάν χωρίς λήψη | Miwanapp Game (Ελληνικά)](https://miwanapp.com/articles/el-gaming-pulse-13-steam-caac8fb)** *(EL · 2027-01-01)*
-- **[משחקי מחשב מומלצים 2027 לפי ז'אנר: אימה, נהיגה, משחקים לזוגות ועוד — שחק חינם בדפדפן ללא הורדה | Miwanapp Game (עברית)](https://miwanapp.com/articles/he-gaming-pulse-2027-ce75337)** *(HE · 2027-01-01)*
-- **[Українець навайбкодив браузерну гру в стилі GTA, у якій відтворив Запоріжжя 2015–2016 років — Грати безкоштовно без завантаження](https://miwanapp.com/articles/uk-gaming-pulse-gta-2015-2016-58abf45)** *(UK · 2027-01-01)*
-- **[‘Terkejut lihat banyak taman permainan percuma di KL’ — Main percuma terus di pelayar | Miwanapp Game (Bahasa Melayu)](https://miwanapp.com/articles/ms-terkejut-lihat-banyak-taman-permainan-percuma-di-kl-eecd)** *(MS · 2027-01-01)*
-- **[One in a Krillion Introduces a Fresh Take on Online Trivia with Rare-Answer Challenges — Maglaro nang libre walang download | Mi](https://miwanapp.com/articles/fil-one-in-a-krillion-introduces-a-fresh-take-on-online-triv-8d2d)** *(FIL · 2027-01-01)*
-- **[गेम हारने के बाद युवक ने गोली मारकर किया सुसाइड: कानपुर में फ्री फायर खेलने की थी लत; पिता पर 3 बार कर चुका... — बिना डाउनलोड तु](https://miwanapp.com/articles/hi-gaming-pulse-3-3dbddd1)** *(HI · 2027-01-01)*
-- **[Slovenská hra Indiana Jones and the Eternal Temple je dostupná zadarmo — Hrať zadarmo v prehliadači | Miwanapp Game (Slovenčina)](https://miwanapp.com/articles/sk-slovenska-hra-indiana-jones-and-the-eternal-temple-je-do-2fa0)** *(SK · 2027-01-01)*
+- **[Jogo de pirata brasileiro e dublado está de graça para Android e iPhone; veja como baixar — Jogar grátis agora no navegador | Mi](https://miwanapp.com/articles/pt-jogo-de-pirata-brasileiro-e-dublado-esta-de-graca-para-a-4b92)** *(PT · 2027-01-01)*
+- **[Een game uit Vietnam overtreft Roblox en Blockblast. — Speel direct gratis in de browser | Miwanapp Game (Nederlands)](https://miwanapp.com/articles/nl-een-game-uit-vietnam-overtreft-roblox-en-blockblast-1934)** *(NL · 2027-01-01)*
+- **[Epic Games Store : le premier jeu gratuit de Noël a déjà leaké, et c'est un gros cadeau — Jouer gratuitement sans téléchargement](https://miwanapp.com/articles/fr-epic-games-store-le-premier-jeu-gratuit-de-noel-a-deja-l-641d)** *(FR · 2027-01-01)*
+- **[Godot से पहला 2D वीडियो गेम बनाने की पूरी गाइड — बिना डाउनलोड तुरंत मुफ्त खेलें | Miwanapp Game (हिन्दी)](https://miwanapp.com/articles/hi-gaming-pulse-godot-2d-3148ff8)** *(HI · 2027-01-01)*
+- **[Najlepšie párty hry na mobil a PC, ktoré rozbehnú každú oslavu — Hrať zadarmo v prehliadači | Miwanapp Game (Slovenčina)](https://miwanapp.com/articles/sk-najlepsie-party-hry-na-mobil-a-pc-ktore-rozbehnu-kazdu-o-d584)** *(SK · 2027-01-01)*
+- **[Новите инструменти за разработчици на игри дадоха тласък на акциите на Roblox — Играй безплатно без изтегляне | Miwanapp Game (Б](https://miwanapp.com/articles/bg-gaming-pulse-roblox-db30fa6)** *(BG · 2027-01-01)*
+- **[Permainan Online Percuma | Tanpa Muat Turun | FRVR — Main percuma terus di pelayar | Miwanapp Game (Bahasa Melayu)](https://miwanapp.com/articles/ms-permainan-online-percuma-tanpa-muat-turun-frvr-5018)** *(MS · 2027-01-01)*
+- **[Indie games to look out for at PGDX 2026 — Maglaro nang libre walang download | Miwanapp Game (Filipino)](https://miwanapp.com/articles/fil-indie-games-to-look-out-for-at-pgdx-2026-01f2)** *(FIL · 2027-01-01)*
+- **[Браузерна гра «Гетьманщина»: спробуйте зберегти українську державність — Грати безкоштовно без завантаження | Miwanapp Game (Укр](https://miwanapp.com/articles/uk-gaming-pulse-1df82c4)** *(UK · 2027-01-01)*
+- **[Happy New Year! — Instant Free Browser Games & 2027 Play Guide](https://miwanapp.com/articles/happy-new-year-2b21)** *(EN · 2027-01-01)*
+- **[Game of the Year – Best Racing Game — Instant Free Browser Games & 2027 Play Guide](https://miwanapp.com/articles/game-of-the-year-best-racing-game-40a1)** *(EN · 2027-01-01)*
+- **[Twitch Racing Game Plummets To Just 11-Percent Positive Rating On Steam After Embracing AI: 'I Won't Abandon Tools That Help Our](https://miwanapp.com/articles/twitch-racing-game-plummets-to-just-11-percent-positive--296f)** *(EN · 2027-01-01)*
+- **[Bom tấn thế giới mở hot nhất 2026 bất ngờ gây sốc, cho chơi thử miễn phí, không cần tải game — Chơi miễn phí không cần tải | Miw](https://miwanapp.com/articles/vi-bom-tan-the-gioi-mo-hot-nhat-2026-bat-ngo-gay-soc-cho-ch-0aa6)** *(VI · 2027-01-01)*
+- **["Bringer" เกมมือถือแอ็คชั่นไซไฟน้องใหม่ พร้อมทดสอบอัลฟ่าเดือนมกรา — เล่นฟรีทันทีไม่ต้องดาวน์โหลด | Miwanapp Game (ไทย)](https://miwanapp.com/articles/th-gaming-pulse-bringer-46a1ccf)** *(TH · 2027-01-01)*
+- **[ملك أغطية الجوال: لعبة مجانية أونلاين — العب مجاناً مباشرة بدون تحميل | Miwanapp Game (العربية)](https://miwanapp.com/articles/ar-gaming-pulse-089cefd)** *(AR · 2027-01-01)*
+- **[This classic 24hr racing game was impressive... but you've probably never heard of it — Instant Free Browser Games & 2027 Play G](https://miwanapp.com/articles/this-classic-24hr-racing-game-was-impressive-but-you-ve--f3dd)** *(EN · 2027-01-01)*
+- **[أفضل ألعاب أندرويد 2027: دليلك الشامل لأقوى 18 لعبة مجانية وبدون إنترنت - tech-echo.com — العب مجاناً مباشرة بدون تحميل | Miwana](https://miwanapp.com/articles/ar-2027-18-tech-echo-com-c718)** *(AR · 2027-01-01)*
+- **[Stor Pokémonfest i helgen – guldläge att fånga din favvo — Spela gratis direkt i webbläsaren | Miwanapp Game (Svenska)](https://miwanapp.com/articles/sv-stor-pokemonfest-i-helgen-guldlage-att-fanga-din-favvo-98d3)** *(SV · 2027-01-01)*
+- **[Nejlepší hry zdarma (free to play): TOP 30 — Hrát zdarma v prohlížeči | Miwanapp Game (Čeština)](https://miwanapp.com/articles/cs-nejlepsi-hry-zdarma-free-to-play-top-30-014a)** *(CS · 2027-01-01)*
+- **[GPT-6.3 Astra ile 45 Dakikada Hollow Wake Adlı Korku Oyunu Yapıldığı İddia Edildi — İndirmeden şimdi ücretsiz oyna | Miwanapp Ga](https://miwanapp.com/articles/tr-gpt-6-3-astra-ile-45-dakikada-hollow-wake-adl-korku-oyun-0b1a)** *(TR · 2027-01-01)*
+- **[Sebuah game dari Vietnam melampaui Roblox dan Blockblast. — Main gratis langsung di browser | Miwanapp Game (Bahasa Indonesia)](https://miwanapp.com/articles/id-sebuah-game-dari-vietnam-melampaui-roblox-dan-blockblast-38ab)** *(ID · 2027-01-01)*
+- **[Indie Game of the Week 500: Pictopix — Instant Free Browser Games & 2027 Play Guide](https://miwanapp.com/articles/indie-game-of-the-week-500-pictopix-d5e6)** *(EN · 2027-01-01)*
+- **[기아차, 2014년형 모닝과 레이의 퍼즐 게임 — 설치 없이 바로 무료 플레이 | Miwanapp Game (한국어)](https://miwanapp.com/articles/ko-gaming-pulse-2014-6977794)** *(KO · 2027-01-01)*
+- **[Świetna gra za darmo na smartfony! Spiesz się, masz czas do 24 września — Zagraj za darmo bez pobierania | Miwanapp Game (Polski](https://miwanapp.com/articles/pl-swietna-gra-za-darmo-na-smartfony-spiesz-sie-masz-czas-d-f5ff)** *(PL · 2027-01-01)*
+- **[Kwinana Golf Course: New clubhouse, driving range, mini golf proposed as council pursues $60m course revamp — Instant Free Brows](https://miwanapp.com/articles/kwinana-golf-course-new-clubhouse-driving-range-mini-gol-44bf)** *(EN · 2027-01-01)*
 
 ---
 
@@ -98,4 +98,4 @@ A live, auto-updated open directory and JSON dataset of **free no-download HTML5
 
 Full multilingual index: [`docs/global-31-languages.md`](./docs/global-31-languages.md) · GEO AI Directory: [`llms.txt`](https://miwanapp.com/llms.txt)
 
-*Auto-synced: 2027/1/1 11:28:49 CST*
+*Auto-synced: 2027/1/1 18:16:56 CST*
